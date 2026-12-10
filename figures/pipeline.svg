@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 260" width="1190" height="260" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+  <rect width="1190" height="260" fill="#ffffff"/>
+  <g fill="none" stroke="#444" stroke-width="1.2">
+    <!-- sources -->
+    <rect x="20" y="42" width="170" height="56" rx="3"/>
+    <rect x="20" y="152" width="170" height="56" rx="3"/>
+    <!-- groups -->
+    <rect x="245" y="20" width="185" height="56" rx="3" fill="#f2f4f7"/>
+    <rect x="245" y="102" width="185" height="56" rx="3" fill="#f2f4f7"/>
+    <rect x="245" y="184" width="185" height="56" rx="3" fill="#f2f4f7"/>
+    <!-- steps -->
+    <rect x="475" y="92" width="150" height="76" rx="3"/>
+    <rect x="665" y="92" width="140" height="76" rx="3"/>
+    <rect x="845" y="92" width="140" height="76" rx="3"/>
+    <rect x="1025" y="92" width="150" height="76" rx="3"/>
+    <!-- arrows: sources to groups -->
+    <path d="M190,70 L243,48" marker-end="url(#arr)"/>
+    <path d="M190,180 L243,130" marker-end="url(#arr)"/>
+    <path d="M190,180 L243,212" marker-end="url(#arr)"/>
+    <!-- groups to step 1 -->
+    <path d="M430,48 L450,48 L450,130 L473,130" marker-end="url(#arr)"/>
+    <path d="M430,130 L473,130"/>
+    <path d="M430,212 L450,212 L450,130"/>
+    <!-- steps -->
+    <path d="M625,130 L663,130" marker-end="url(#arr)"/>
+    <path d="M805,130 L843,130" marker-end="url(#arr)"/>
+    <path d="M985,130 L1023,130" marker-end="url(#arr)"/>
+  </g>
+  <g font-size="13" fill="#111" text-anchor="middle">
+    <text x="105" y="66">Agent PRs</text>
+    <text x="105" y="84" font-size="11" fill="#555">AIDev dataset</text>
+    <text x="105" y="176">Human-account PRs</text>
+    <text x="105" y="194" font-size="11" fill="#555">GitHub API</text>
+
+    <text x="337" y="44">Agent</text>
+    <text x="337" y="62" font-size="11" fill="#555">n = 338</text>
+    <text x="337" y="126">Human, AI use disclosed</text>
+    <text x="337" y="144" font-size="11" fill="#555">n = 115</text>
+    <text x="337" y="208">Human, no disclosure</text>
+    <text x="337" y="226" font-size="11" fill="#555">n = 153</text>
+
+    <text x="550" y="118">Get each file</text>
+    <text x="550" y="136" font-size="11" fill="#555">before: merge base</text>
+    <text x="550" y="152" font-size="11" fill="#555">after: PR head</text>
+    <text x="735" y="126">Run Bandit</text>
+    <text x="735" y="144">and Semgrep</text>
+    <text x="915" y="126">Keep only</text>
+    <text x="915" y="144">new warnings</text>
+    <text x="915" y="160" font-size="11" fill="#555">88 warnings</text>
+    <text x="1100" y="126">Review each</text>
+    <text x="1100" y="144">by hand</text>
+    <text x="1100" y="160" font-size="11" fill="#555">real / false / old</text>
+  </g>
+  <text x="105" y="228" font-size="10.5" fill="#666" text-anchor="middle">split by AI disclosure</text>
+  <text x="105" y="242" font-size="10.5" fill="#666" text-anchor="middle">in PR text and commits</text>
+</svg>

@@ -1,0 +1,5 @@
+pandas
+pyarrow
+huggingface_hub
+bandit==1.8.6
+semgrep==1.136.0

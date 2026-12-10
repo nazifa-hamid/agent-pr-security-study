@@ -1,0 +1,6 @@
+data/
+vendor/
+pool_agent_raw.csv
+*.log
+.DS_Store
+__pycache__/

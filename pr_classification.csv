@@ -1,0 +1,134 @@
+group,repo,number,final_status,signal_location,matched_signal
+human,Skyvern-AI/skyvern,9817,excluded,,more than 300 changed files
+agent,barun-saha/slide-deck-ai,152,excluded,,more than 300 changed files
+agent,cnmetlab/cnmaps,146,excluded,,more than 300 changed files
+human,marin-community/marin,12666,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12670,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12681,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12691,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12705,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12752,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12759,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12760,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12761,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12765,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12766,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12779,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12823,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,marin-community/marin,12828,excluded,,repo policy removes AI attribution from PRs; disclosure cannot be judged
+human,pytorch/pytorch,207827,excluded,,bot account (pytorchbot)
+human,567-labs/instructor,3037,moved_to_disclosed_ai,commit_message,Co-authored-by: OpenAI Codex
+human,567-labs/instructor,3041,moved_to_disclosed_ai,branch_name,codex/partial-completeness-models
+human,567-labs/instructor,3043,moved_to_disclosed_ai,branch_name,codex/skip-incomplete-strict-parse
+human,567-labs/instructor,3048,moved_to_disclosed_ai,body,OpenAI Codex assisted with the investigat
+human,567-labs/instructor,3050,moved_to_disclosed_ai,body,"OpenAI Codex assisted with the investigation, implement"
+human,567-labs/instructor,3051,moved_to_disclosed_ai,body,🤖
+human,567-labs/instructor,3052,moved_to_disclosed_ai,body,🤖
+human,567-labs/instructor,3053,moved_to_disclosed_ai,body,AI-assisted
+human,567-labs/instructor,3054,moved_to_disclosed_ai,body,🤖
+human,567-labs/instructor,3099,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,567-labs/instructor,3131,moved_to_disclosed_ai,branch_name,codex/stream-json-spans
+human,Alfanous-team/alfanous,621,moved_to_disclosed_ai,commit_author,commits authored by the Copilot bot account
+human,BerriAI/litellm,56167,moved_to_disclosed_ai,commit_message,Co-authored-by: Devin AI <158243242+devin-ai
+human,BerriAI/litellm,56169,moved_to_disclosed_ai,commit_message,Co-Authored-By: Devin AI <158243242+devin-ai
+human,MervinPraison/PraisonAI,6971,moved_to_disclosed_ai,body,This change was prepared by an AI coding agent and was not reviewed by a human before submission
+human,MervinPraison/PraisonAI,6991,moved_to_disclosed_ai,body,"Prepared and tested with Codex, including a separate AI review"
+human,MervinPraison/PraisonAI,7037,moved_to_disclosed_ai,body,ai-generated
+human,PolicyEngine/policyengine-us,10354,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,PostHog/posthog,147962,moved_to_disclosed_ai,body,🤖
+human,PostHog/posthog,147981,moved_to_disclosed_ai,body,🤖
+human,PostHog/posthog,147982,moved_to_disclosed_ai,body,🤖
+human,PostHog/posthog,148056,moved_to_disclosed_ai,body,🤖
+human,PostHog/posthog,148057,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7009,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7010,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7011,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7013,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7017,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7018,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7022,moved_to_disclosed_ai,commit_message,🤖
+human,PrefectHQ/fastmcp,7026,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7028,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7030,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7037,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7043,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/fastmcp,7044,moved_to_disclosed_ai,body,🤖
+human,PrefectHQ/prefect,24196,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17457,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17481,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17645,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17646,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17664,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17670,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17687,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17691,moved_to_disclosed_ai,body,🤖
+human,Significant-Gravitas/AutoGPT,17694,moved_to_disclosed_ai,body,🤖
+human,TracecatHQ/tracecat,4325,moved_to_disclosed_ai,commit_message,Co-authored-by: devin-ai-integration[bot] <158243242+devin-ai
+human,basicmachines-co/basic-memory,2222,moved_to_disclosed_ai,body,🤖
+human,browser-use/browser-use,6425,moved_to_disclosed_ai,branch_name,codex/library-onboarding-20261115
+human,browser-use/browser-use,6430,moved_to_disclosed_ai,body,🤖
+human,browser-use/browser-use,6477,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,browser-use/browser-use,6485,moved_to_disclosed_ai,body,🤖
+human,circuit-synth/circuit-synth,610,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,crewAIInc/crewAI,10193,moved_to_disclosed_ai,body,🤖
+human,crewAIInc/crewAI,10211,moved_to_disclosed_ai,body,🤖
+human,crewAIInc/crewAI,10234,moved_to_disclosed_ai,body,🤖
+human,getsentry/sentry,133441,moved_to_disclosed_ai,body,🤖
+human,getsentry/sentry,133544,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,homeassistant-ai/ha-mcp,3154,moved_to_disclosed_ai,body,ai-generated
+human,homeassistant-ai/ha-mcp,3195,moved_to_disclosed_ai,body,ai-generated
+human,homeassistant-ai/ha-mcp,3196,moved_to_disclosed_ai,body,ai-generated
+human,homeassistant-ai/ha-mcp,3223,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,homeassistant-ai/ha-mcp,3239,moved_to_disclosed_ai,body,ai-generated
+human,homeassistant-ai/ha-mcp,3248,moved_to_disclosed_ai,body,ai-generated
+human,homeassistant-ai/ha-mcp,3284,moved_to_disclosed_ai,body,ai-generated
+human,lablup/backend.ai,17326,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17356,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17375,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,lablup/backend.ai,17392,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17456,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17457,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17458,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17466,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17470,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17471,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17475,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17501,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17559,moved_to_disclosed_ai,body,🤖
+human,lablup/backend.ai,17560,moved_to_disclosed_ai,body,🤖
+human,mlflow/mlflow,28316,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,nexi-lab/nexus,4846,moved_to_disclosed_ai,body,🤖
+human,pandas-dev/pandas,72438,moved_to_disclosed_ai,commit_message,Co-authored-by: Claude
+human,pandas-dev/pandas,72522,moved_to_disclosed_ai,body,I used AI to develop this pull request
+human,pandas-dev/pandas,72523,moved_to_disclosed_ai,body,"AI assistance: OpenAI Codex ... helped reproduce the issue, implement the fix, write and run the tests"
+human,pandas-dev/pandas,72525,moved_to_disclosed_ai,body,I used Claude
+human,pandas-dev/pandas,72585,moved_to_disclosed_ai,body,I used AI to develop this pull request
+human,pandas-dev/pandas,72589,moved_to_disclosed_ai,body,I used OpenAI Codex
+human,polarsource/polar,17822,moved_to_disclosed_ai,branch_name,codex/worker-task-sessions
+human,polarsource/polar,17828,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,polarsource/polar,17835,moved_to_disclosed_ai,body,🤖
+human,pytorch/pytorch,207621,moved_to_disclosed_ai,commit_message,Claude Code (AI assist
+human,pytorch/pytorch,207642,moved_to_disclosed_ai,body,Agent details
+human,pytorch/pytorch,207679,moved_to_disclosed_ai,body,Agent details
+human,pytorch/pytorch,207728,moved_to_disclosed_ai,body,Agent details
+human,pytorch/pytorch,207787,moved_to_disclosed_ai,body,Agent details
+human,robotocore/robotocore,372,moved_to_disclosed_ai,body,🤖
+human,shotgun-sh/shotgun,535,moved_to_disclosed_ai,commit_message,Made-with: Cursor
+human,shotgun-sh/shotgun,538,moved_to_disclosed_ai,body,Made with [Cursor
+human,thinking-machines-lab/tinker-cookbook,930,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,thinking-machines-lab/tinker-cookbook,931,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,thinking-machines-lab/tinker-cookbook,939,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,thinking-machines-lab/tinker-cookbook,948,moved_to_disclosed_ai,branch_name,codex/use-o200k-tokenizer-class
+human,thinking-machines-lab/tinker-cookbook,955,moved_to_disclosed_ai,body,🤖
+human,thinking-machines-lab/tinker-cookbook,959,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1395,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1397,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1485,moved_to_disclosed_ai,commit_message,Co-Authored-By: Claude
+human,tradingstrategy-ai/web3-ethereum-defi,1581,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1642,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1724,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1726,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1733,moved_to_disclosed_ai,body,🤖
+human,tradingstrategy-ai/web3-ethereum-defi,1789,moved_to_disclosed_ai,body,🤖
+human,vllm-project/vllm,71736,moved_to_disclosed_ai,body,- [x] AI assistance was used during the creation of this PR
+human,vllm-project/vllm,71833,moved_to_disclosed_ai,commit_message,Co-authored-by: Codex <codex
