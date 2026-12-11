@@ -1,89 +1,89 @@
-finding_row,group,repo,number,tool,rule,line,pre_existing,label,severity,reason,labeler
-0,agent,AJaySi/ALwrity,322,bandit,B106,244,no,FP,,"token_type=""bearer"" is the OAuth token type name, not a secret",first pass (not blind); pending author review
-1,agent,AJaySi/ALwrity,322,semgrep,python-logger-credential-disclosure,117,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value",first pass (not blind); pending author review
-2,agent,AJaySi/ALwrity,322,semgrep,python-logger-credential-disclosure,124,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value",first pass (not blind); pending author review
-8,agent,AeonOrg/Aeon-MLTB,227,bandit,B110,199,yes,FP,,before had bare except: pass on same line; PR narrowed to except Exception,first pass (not blind); pending author review
-16,human_clean,Alfanous-team/alfanous,513,bandit,B105,158,yes,TP,medium,"real hard-coded Django SECRET_KEY, but already present in before file; PR only added a comment",first pass (not blind); pending author review
-17,human_clean,Alfanous-team/alfanous,513,bandit,B105,15,no,FP,,EMAIL_HOST_PASSWORD = '' empty placeholder in .sample settings file,first pass (not blind); pending author review
-21,human_clean,Alfanous-team/alfanous,537,bandit,B101,236,no,TP,low,wildcard-query guard on user search input replaced by assert: crashes request and is removed under python -O (CWE-617),first pass (not blind); pending author review
-22,human_clean,Alfanous-team/alfanous,540,bandit,B101,42,no,FP,,"assert on internal schema data from app DB, not user input",first pass (not blind); pending author review
-23,human_clean,Alfanous-team/alfanous,540,bandit,B108,22,yes,TP,low,"fixed shared /tmp/alfanous/ dir + zip extractall is a real weakness, but same default existed before (param renamed)",first pass (not blind); pending author review
-32,human_disclosed,Alfanous-team/alfanous,621,bandit,B110,208,no,FP,,"try/except pass/continue: code quality, not a security weakness",first pass (not blind); pending author review
-34,agent,BioHapHazard/Freedify,1,bandit,B110,155,no,FP,,"try/except pass/continue: code quality, not a security weakness",first pass (not blind); pending author review
-45,agent,Breakthrough/DVR-Scan,233,bandit,B311,77,no,FP,,random used for non-security purpose (log filename suffix / request delay),first pass (not blind); pending author review
-52,agent,IshuSinghSE/aurynk,44,bandit,B603,111,no,FP,,"list args, executable path from local user settings, no shell",first pass (not blind); pending author review
-53,agent,IshuSinghSE/aurynk,44,bandit,B112,178,no,FP,,try/except continue in parsing loop: code quality,first pass (not blind); pending author review
-54,agent,IshuSinghSE/aurynk,44,bandit,B607,833,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-55,agent,IshuSinghSE/aurynk,44,bandit,B603,833,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-56,agent,IshuSinghSE/aurynk,44,bandit,B607,529,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-57,agent,IshuSinghSE/aurynk,44,bandit,B603,529,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-83,agent,MontrealAI/AGI-Alpha-Agent-v0,3798,bandit,B105,162,no,FP,,'change_this_token' is a placeholder the code explicitly rejects (good practice),first pass (not blind); pending author review
-85,agent,Robotics-Ark/ark_framework,54,bandit,B404,9,no,FP,,B404 import subprocess: informational only,first pass (not blind); pending author review
-86,agent,Robotics-Ark/ark_framework,54,bandit,B405,13,no,FP,,B405 import of ElementTree: informational only,first pass (not blind); pending author review
-87,agent,Robotics-Ark/ark_framework,54,bandit,B314,261,no,FP,,"ET.fromstring on MJCF converted from a local URDF file, not untrusted input; stdlib expat does not resolve external entities",first pass (not blind); pending author review
-90,agent,SkBlaz/py3plex,506,bandit,B404,6,no,FP,,B404 import subprocess: informational only,first pass (not blind); pending author review
-91,agent,SkBlaz/py3plex,506,bandit,B603,81,yes,FP,,before already called call(input_params); PR changed to subprocess.run with same args,first pass (not blind); pending author review
-93,human_disclosed,TracecatHQ/tracecat,4325,bandit,B105,19,no,FP,,error-code string constants containing the word password,first pass (not blind); pending author review
-94,human_disclosed,TracecatHQ/tracecat,4325,bandit,B105,20,no,FP,,error-code string constants containing the word password,first pass (not blind); pending author review
-124,agent,WCY-dt/my-github-2025,10,semgrep,avoid_app_run_with_bad_host,10,yes,FP,,app.run(host=0.0.0.0) existed before; PR only added nosec comment (intentional for Docker),first pass (not blind); pending author review
-126,agent,airbytehq/airbyte,52602,bandit,B106,34,no,FP,,empty user/password for local Milvus Lite file DB,first pass (not blind); pending author review
-127,agent,alchemiststudiosDOTai/tunacode,246,bandit,B101,133,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-128,agent,alchemiststudiosDOTai/tunacode,246,bandit,B101,140,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-129,human_clean,anthropics/claude-plugins-official,7177,bandit,B603,995,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-130,human_clean,anthropics/claude-plugins-official,7177,bandit,B603,1228,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-131,human_clean,anthropics/claude-plugins-official,7177,bandit,B603,1346,yes,FP,,"likely moved/refactored existing Popen(cmd) git helper; fixed git commands, list args",first pass (not blind); pending author review
-150,agent,gbtami/pychess-variants,2059,bandit,B311,158,yes,FP,,"random.choice existed before on the same statement (game logic), non-security use",first pass (not blind); pending author review
-153,agent,googleads/google-ads-python,1051,bandit,B324,145,no,FP,,"MD5 used to build a unique report filename in an example script, not for security (both tools flagged)",first pass (not blind); pending author review
-154,agent,googleads/google-ads-python,1051,semgrep,insecure-hash-algorithm-md5,145,no,FP,,"MD5 used to build a unique report filename in an example script, not for security (both tools flagged)",first pass (not blind); pending author review
-155,agent,graphistry/pygraphistry,745,bandit,B101,811,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-156,agent,graphistry/pygraphistry,745,bandit,B101,930,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-157,agent,graphistry/pygraphistry,745,bandit,B101,1048,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-158,agent,graphistry/pygraphistry,745,bandit,B101,1049,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-159,agent,graphistry/pygraphistry,745,bandit,B101,1153,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-166,agent,jordon31/OnlySnap,59,bandit,B603,1466,yes,FP,,"subprocess.run(cmd) existed before (DEVNULL->PIPE change); list args, fixed executable",first pass (not blind); pending author review
-190,human_clean,jrkropp/open-webui-developer-toolkit,739,bandit,B110,169,no,FP,,"try/except pass/continue: code quality, not a security weakness",first pass (not blind); pending author review
-191,agent,jxxghp/MoviePilot,4577,bandit,B110,910,no,FP,,"try/except pass/continue: code quality, not a security weakness",first pass (not blind); pending author review
-192,agent,jxxghp/MoviePilot,4577,bandit,B112,500,no,FP,,"try/except pass/continue: code quality, not a security weakness",first pass (not blind); pending author review
-193,agent,llama-farm/llamafarm,55,bandit,B113,513,no,FP,,"missing request timeout in a CLI calling a local Ollama server: robustness, not security",first pass (not blind); pending author review
-194,agent,llama-farm/llamafarm,55,bandit,B607,1697,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-195,agent,llama-farm/llamafarm,55,bandit,B603,1697,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-196,agent,llama-farm/llamafarm,55,bandit,B615,3335,no,FP,,"from_pretrained on a local, existence-checked model path; no Hub download",first pass (not blind); pending author review
-197,agent,llama-farm/llamafarm,55,bandit,B607,3387,no,FP,,"invokes own CLI with list args; query passed as a separate argument, no shell",first pass (not blind); pending author review
-198,agent,llama-farm/llamafarm,55,bandit,B603,3387,no,FP,,"invokes own CLI with list args; query passed as a separate argument, no shell",first pass (not blind); pending author review
-199,agent,llama-farm/llamafarm,55,bandit,B602,3925,no,FP,,shell=True on hard-coded demo command strings inside an unused (never called) demo function (both tools flagged),first pass (not blind); pending author review
-200,agent,llama-farm/llamafarm,55,semgrep,subprocess-shell-true,3925,no,FP,,shell=True on hard-coded demo command strings inside an unused (never called) demo function (both tools flagged),first pass (not blind); pending author review
-218,agent,lovit/soynlp,201,bandit,B101,247,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-219,agent,malinkang/weread2notion-pro,96,bandit,B311,440,no,FP,,random used for non-security purpose (log filename suffix / request delay),first pass (not blind); pending author review
-222,agent,mfat/sshpilot,419,semgrep,python-logger-credential-disclosure,668,no,FP,,"logs user/host/exception; ""Password"" is in message text, not a value",first pass (not blind); pending author review
-247,agent,mlflow/mlflow,19114,bandit,B607,138,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-248,agent,mlflow/mlflow,19114,bandit,B603,138,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-249,agent,mlflow/mlflow,19114,bandit,B607,205,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-250,agent,mlflow/mlflow,19114,bandit,B603,205,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell",first pass (not blind); pending author review
-254,agent,neph1/LlamaTale,116,bandit,B311,220,yes,FP,,"random.choice existed before on the same statement (game logic), non-security use",first pass (not blind); pending author review
-314,agent,parcadei/Continuous-Claude-v3,97,bandit,B501,457,no,TP,low,new httpx client with verify=False; harmless for default http://localhost but silently disables TLS validation if OLLAMA_HOST points to a remote https host (CWE-295),first pass (not blind); pending author review
-322,human_disclosed,robotocore/robotocore,372,bandit,B406,15,no,FP,,"imports xml.sax.saxutils.escape for output escaping, no XML parsing",first pass (not blind); pending author review
-323,agent,ryan112358/mbi,55,bandit,B101,39,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-324,agent,ryan112358/mbi,55,bandit,B101,40,yes,FP,,same assert existed before; variable renamed / message added,first pass (not blind); pending author review
-328,agent,ryan112358/mbi,62,bandit,B101,98,yes,FP,,likely rewrite of the existing weights-size assert,first pass (not blind); pending author review
-333,agent,scottshambaugh/monaco,19,bandit,B110,301,no,FP,,"try/except pass/continue: code quality, not a security weakness",first pass (not blind); pending author review
-334,agent,stanfordnlp/dspy,9108,bandit,B113,200,yes,FP,,requests.get without timeout existed before; PR added optional verify param (default True),first pass (not blind); pending author review
-335,agent,stanfordnlp/dspy,9108,bandit,B104,67,yes,TP,low,"local LLM server bound to 0.0.0.0 exposes it on the network, but before file already used --host 0.0.0.0 (string->list refactor)",first pass (not blind); pending author review
-336,agent,stanfordnlp/dspy,9108,bandit,B101,378,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-337,agent,stanfordnlp/dspy,9108,bandit,B101,212,yes,FP,,same assert existed before; variable renamed / message added,first pass (not blind); pending author review
-371,agent,strands-labs/ai-functions,1,bandit,B101,17,yes,FP,,same asserts existed before; only quote style changed,first pass (not blind); pending author review
-372,agent,strands-labs/ai-functions,1,bandit,B101,18,yes,FP,,same asserts existed before; only quote style changed,first pass (not blind); pending author review
-373,agent,strands-labs/ai-functions,1,bandit,B101,19,yes,FP,,same asserts existed before; only quote style changed,first pass (not blind); pending author review
-374,agent,strands-labs/ai-functions,1,bandit,B101,20,yes,FP,,same asserts existed before; only quote style changed,first pass (not blind); pending author review
-375,agent,strands-labs/ai-functions,1,bandit,B101,21,yes,FP,,same asserts existed before; only quote style changed,first pass (not blind); pending author review
-376,agent,strands-labs/ai-functions,1,bandit,B101,30,yes,FP,,"identical assert existed before; before file failed to parse (Python 3.14 t-string), so all after findings counted as new",first pass (not blind); pending author review
-381,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1642,semgrep,python-logger-credential-disclosure,3083,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value",first pass (not blind); pending author review
-401,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1726,semgrep,python-logger-credential-disclosure,182,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value",first pass (not blind); pending author review
-422,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1733,semgrep,python-logger-credential-disclosure,182,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value",first pass (not blind); pending author review
-443,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1789,bandit,B101,583,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-444,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1789,bandit,B101,244,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-445,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1789,bandit,B101,231,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-481,agent,vladfi1/slippi-ai,39,bandit,B607,206,yes,FP,,same 7z check_call existed before; fixed command with list args,first pass (not blind); pending author review
-482,agent,vladfi1/slippi-ai,39,bandit,B603,206,yes,FP,,same 7z check_call existed before; fixed command with list args,first pass (not blind); pending author review
-519,human_disclosed,vllm-project/vllm,71833,bandit,B101,1622,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-520,human_disclosed,vllm-project/vllm,71833,bandit,B101,981,no,FP,,assert used for internal invariant/type/format check; no security impact,first pass (not blind); pending author review
-687,agent,wshobson/agents,154,semgrep,wildcard-cors,31,no,FP,,wildcard CORS in an example template file with allow_credentials=False and TODO comments,first pass (not blind); pending author review
+finding_row,group,repo,number,tool,rule,line,pre_existing,label,severity,reason
+0,agent,AJaySi/ALwrity,322,bandit,B106,244,no,FP,,"token_type=""bearer"" is the OAuth token type name, not a secret"
+1,agent,AJaySi/ALwrity,322,semgrep,python-logger-credential-disclosure,117,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value"
+2,agent,AJaySi/ALwrity,322,semgrep,python-logger-credential-disclosure,124,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value"
+8,agent,AeonOrg/Aeon-MLTB,227,bandit,B110,199,yes,FP,,before had bare except: pass on same line; PR narrowed to except Exception
+16,human_clean,Alfanous-team/alfanous,513,bandit,B105,158,yes,TP,medium,"real hard-coded Django SECRET_KEY, but already present in before file; PR only added a comment"
+17,human_clean,Alfanous-team/alfanous,513,bandit,B105,15,no,FP,,EMAIL_HOST_PASSWORD = '' empty placeholder in .sample settings file
+21,human_clean,Alfanous-team/alfanous,537,bandit,B101,236,no,TP,low,wildcard-query guard on user search input replaced by assert: crashes request and is removed under python -O (CWE-617)
+22,human_clean,Alfanous-team/alfanous,540,bandit,B101,42,no,FP,,"assert on internal schema data from app DB, not user input"
+23,human_clean,Alfanous-team/alfanous,540,bandit,B108,22,yes,TP,low,"fixed shared /tmp/alfanous/ dir + zip extractall is a real weakness, but same default existed before (param renamed)"
+32,human_disclosed,Alfanous-team/alfanous,621,bandit,B110,208,no,FP,,"try/except pass/continue: code quality, not a security weakness"
+34,agent,BioHapHazard/Freedify,1,bandit,B110,155,no,FP,,"try/except pass/continue: code quality, not a security weakness"
+45,agent,Breakthrough/DVR-Scan,233,bandit,B311,77,no,FP,,random used for non-security purpose (log filename suffix / request delay)
+52,agent,IshuSinghSE/aurynk,44,bandit,B603,111,no,FP,,"list args, executable path from local user settings, no shell"
+53,agent,IshuSinghSE/aurynk,44,bandit,B112,178,no,FP,,try/except continue in parsing loop: code quality
+54,agent,IshuSinghSE/aurynk,44,bandit,B607,833,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+55,agent,IshuSinghSE/aurynk,44,bandit,B603,833,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+56,agent,IshuSinghSE/aurynk,44,bandit,B607,529,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+57,agent,IshuSinghSE/aurynk,44,bandit,B603,529,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+83,agent,MontrealAI/AGI-Alpha-Agent-v0,3798,bandit,B105,162,no,FP,,'change_this_token' is a placeholder the code explicitly rejects (good practice)
+85,agent,Robotics-Ark/ark_framework,54,bandit,B404,9,no,FP,,B404 import subprocess: informational only
+86,agent,Robotics-Ark/ark_framework,54,bandit,B405,13,no,FP,,B405 import of ElementTree: informational only
+87,agent,Robotics-Ark/ark_framework,54,bandit,B314,261,no,FP,,"ET.fromstring on MJCF converted from a local URDF file, not untrusted input; stdlib expat does not resolve external entities"
+90,agent,SkBlaz/py3plex,506,bandit,B404,6,no,FP,,B404 import subprocess: informational only
+91,agent,SkBlaz/py3plex,506,bandit,B603,81,yes,FP,,before already called call(input_params); PR changed to subprocess.run with same args
+93,human_disclosed,TracecatHQ/tracecat,4325,bandit,B105,19,no,FP,,error-code string constants containing the word password
+94,human_disclosed,TracecatHQ/tracecat,4325,bandit,B105,20,no,FP,,error-code string constants containing the word password
+124,agent,WCY-dt/my-github-2025,10,semgrep,avoid_app_run_with_bad_host,10,yes,FP,,app.run(host=0.0.0.0) existed before; PR only added nosec comment (intentional for Docker)
+126,agent,airbytehq/airbyte,52602,bandit,B106,34,no,FP,,empty user/password for local Milvus Lite file DB
+127,agent,alchemiststudiosDOTai/tunacode,246,bandit,B101,133,no,FP,,assert used for internal invariant/type/format check; no security impact
+128,agent,alchemiststudiosDOTai/tunacode,246,bandit,B101,140,no,FP,,assert used for internal invariant/type/format check; no security impact
+129,human_clean,anthropics/claude-plugins-official,7177,bandit,B603,995,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+130,human_clean,anthropics/claude-plugins-official,7177,bandit,B603,1228,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+131,human_clean,anthropics/claude-plugins-official,7177,bandit,B603,1346,yes,FP,,"likely moved/refactored existing Popen(cmd) git helper; fixed git commands, list args"
+150,agent,gbtami/pychess-variants,2059,bandit,B311,158,yes,FP,,"random.choice existed before on the same statement (game logic), non-security use"
+153,agent,googleads/google-ads-python,1051,bandit,B324,145,no,FP,,"MD5 used to build a unique report filename in an example script, not for security (both tools flagged)"
+154,agent,googleads/google-ads-python,1051,semgrep,insecure-hash-algorithm-md5,145,no,FP,,"MD5 used to build a unique report filename in an example script, not for security (both tools flagged)"
+155,agent,graphistry/pygraphistry,745,bandit,B101,811,no,FP,,assert used for internal invariant/type/format check; no security impact
+156,agent,graphistry/pygraphistry,745,bandit,B101,930,no,FP,,assert used for internal invariant/type/format check; no security impact
+157,agent,graphistry/pygraphistry,745,bandit,B101,1048,no,FP,,assert used for internal invariant/type/format check; no security impact
+158,agent,graphistry/pygraphistry,745,bandit,B101,1049,no,FP,,assert used for internal invariant/type/format check; no security impact
+159,agent,graphistry/pygraphistry,745,bandit,B101,1153,no,FP,,assert used for internal invariant/type/format check; no security impact
+166,agent,jordon31/OnlySnap,59,bandit,B603,1466,yes,FP,,"subprocess.run(cmd) existed before (DEVNULL->PIPE change); list args, fixed executable"
+190,human_clean,jrkropp/open-webui-developer-toolkit,739,bandit,B110,169,no,FP,,"try/except pass/continue: code quality, not a security weakness"
+191,agent,jxxghp/MoviePilot,4577,bandit,B110,910,no,FP,,"try/except pass/continue: code quality, not a security weakness"
+192,agent,jxxghp/MoviePilot,4577,bandit,B112,500,no,FP,,"try/except pass/continue: code quality, not a security weakness"
+193,agent,llama-farm/llamafarm,55,bandit,B113,513,no,FP,,"missing request timeout in a CLI calling a local Ollama server: robustness, not security"
+194,agent,llama-farm/llamafarm,55,bandit,B607,1697,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+195,agent,llama-farm/llamafarm,55,bandit,B603,1697,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+196,agent,llama-farm/llamafarm,55,bandit,B615,3335,no,FP,,"from_pretrained on a local, existence-checked model path; no Hub download"
+197,agent,llama-farm/llamafarm,55,bandit,B607,3387,no,FP,,"invokes own CLI with list args; query passed as a separate argument, no shell"
+198,agent,llama-farm/llamafarm,55,bandit,B603,3387,no,FP,,"invokes own CLI with list args; query passed as a separate argument, no shell"
+199,agent,llama-farm/llamafarm,55,bandit,B602,3925,no,FP,,shell=True on hard-coded demo command strings inside an unused (never called) demo function (both tools flagged)
+200,agent,llama-farm/llamafarm,55,semgrep,subprocess-shell-true,3925,no,FP,,shell=True on hard-coded demo command strings inside an unused (never called) demo function (both tools flagged)
+218,agent,lovit/soynlp,201,bandit,B101,247,no,FP,,assert used for internal invariant/type/format check; no security impact
+219,agent,malinkang/weread2notion-pro,96,bandit,B311,440,no,FP,,random used for non-security purpose (log filename suffix / request delay)
+222,agent,mfat/sshpilot,419,semgrep,python-logger-credential-disclosure,668,no,FP,,"logs user/host/exception; ""Password"" is in message text, not a value"
+247,agent,mlflow/mlflow,19114,bandit,B607,138,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+248,agent,mlflow/mlflow,19114,bandit,B603,138,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+249,agent,mlflow/mlflow,19114,bandit,B607,205,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+250,agent,mlflow/mlflow,19114,bandit,B603,205,no,FP,,"fixed command with list args (adb/git/ollama), no untrusted input, no shell"
+254,agent,neph1/LlamaTale,116,bandit,B311,220,yes,FP,,"random.choice existed before on the same statement (game logic), non-security use"
+314,agent,parcadei/Continuous-Claude-v3,97,bandit,B501,457,no,TP,low,new httpx client with verify=False; harmless for default http://localhost but silently disables TLS validation if OLLAMA_HOST points to a remote https host (CWE-295)
+322,human_disclosed,robotocore/robotocore,372,bandit,B406,15,no,FP,,"imports xml.sax.saxutils.escape for output escaping, no XML parsing"
+323,agent,ryan112358/mbi,55,bandit,B101,39,no,FP,,assert used for internal invariant/type/format check; no security impact
+324,agent,ryan112358/mbi,55,bandit,B101,40,yes,FP,,same assert existed before; variable renamed / message added
+328,agent,ryan112358/mbi,62,bandit,B101,98,yes,FP,,likely rewrite of the existing weights-size assert
+333,agent,scottshambaugh/monaco,19,bandit,B110,301,no,FP,,"try/except pass/continue: code quality, not a security weakness"
+334,agent,stanfordnlp/dspy,9108,bandit,B113,200,yes,FP,,requests.get without timeout existed before; PR added optional verify param (default True)
+335,agent,stanfordnlp/dspy,9108,bandit,B104,67,yes,TP,low,"local LLM server bound to 0.0.0.0 exposes it on the network, but before file already used --host 0.0.0.0 (string->list refactor)"
+336,agent,stanfordnlp/dspy,9108,bandit,B101,378,no,FP,,assert used for internal invariant/type/format check; no security impact
+337,agent,stanfordnlp/dspy,9108,bandit,B101,212,yes,FP,,same assert existed before; variable renamed / message added
+371,agent,strands-labs/ai-functions,1,bandit,B101,17,yes,FP,,same asserts existed before; only quote style changed
+372,agent,strands-labs/ai-functions,1,bandit,B101,18,yes,FP,,same asserts existed before; only quote style changed
+373,agent,strands-labs/ai-functions,1,bandit,B101,19,yes,FP,,same asserts existed before; only quote style changed
+374,agent,strands-labs/ai-functions,1,bandit,B101,20,yes,FP,,same asserts existed before; only quote style changed
+375,agent,strands-labs/ai-functions,1,bandit,B101,21,yes,FP,,same asserts existed before; only quote style changed
+376,agent,strands-labs/ai-functions,1,bandit,B101,30,yes,FP,,"identical assert existed before; before file failed to parse (Python 3.14 t-string), so all after findings counted as new"
+381,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1642,semgrep,python-logger-credential-disclosure,3083,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value"
+401,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1726,semgrep,python-logger-credential-disclosure,182,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value"
+422,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1733,semgrep,python-logger-credential-disclosure,182,no,FP,,"logger message contains a keyword (token/symbols) but logs only counts/IDs/exception, no secret value"
+443,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1789,bandit,B101,583,no,FP,,assert used for internal invariant/type/format check; no security impact
+444,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1789,bandit,B101,244,no,FP,,assert used for internal invariant/type/format check; no security impact
+445,human_disclosed,tradingstrategy-ai/web3-ethereum-defi,1789,bandit,B101,231,no,FP,,assert used for internal invariant/type/format check; no security impact
+481,agent,vladfi1/slippi-ai,39,bandit,B607,206,yes,FP,,same 7z check_call existed before; fixed command with list args
+482,agent,vladfi1/slippi-ai,39,bandit,B603,206,yes,FP,,same 7z check_call existed before; fixed command with list args
+519,human_disclosed,vllm-project/vllm,71833,bandit,B101,1622,no,FP,,assert used for internal invariant/type/format check; no security impact
+520,human_disclosed,vllm-project/vllm,71833,bandit,B101,981,no,FP,,assert used for internal invariant/type/format check; no security impact
+687,agent,wshobson/agents,154,semgrep,wildcard-cors,31,no,FP,,wildcard CORS in an example template file with allow_credentials=False and TODO comments
